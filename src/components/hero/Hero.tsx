@@ -195,9 +195,9 @@ export const Hero: React.FC<HeroProps> = ({
             </div>
 
             {/* 3D Canvas Rig Container */}
-            <div className="relative w-full h-full rounded-2xl overflow-hidden bg-[radial-gradient(circle_at_50%_40%,#45454c_0%,#2b2b32_55%,#18181c_100%)] shadow-inner">
+            <div className="relative w-full h-full rounded-2xl overflow-hidden bg-[radial-gradient(circle_at_50%_40%,#ffffff_0%,#e5e7eb_55%,#cfd4dc_100%)] shadow-inner">
               {/* Soft studio back illumination flare */}
-              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(213,255,64,0.12)_0%,transparent_70%)] pointer-events-none" />
+              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.65)_0%,transparent_70%)] pointer-events-none" />
               <Suspense
                 fallback={
                   <div className="w-full h-full flex flex-col items-center justify-center text-[#A4A4A4] gap-3">

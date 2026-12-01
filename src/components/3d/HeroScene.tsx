@@ -314,9 +314,9 @@ function CinematicParticles({ count = 28 }: { count?: number }) {
         <mesh key={i} position={p.position} scale={p.scale}>
           <sphereGeometry args={[1, 12, 12]} />
           <meshBasicMaterial
-            color={i % 3 === 0 ? '#D5FF40' : i % 3 === 1 ? '#22d3ee' : '#f5f3ef'}
+            color={i % 3 === 0 ? '#65a30d' : i % 3 === 1 ? '#0284c7' : '#3f3f46'}
             transparent
-            opacity={0.4}
+            opacity={0.45}
           />
         </mesh>
       ))}
@@ -337,8 +337,8 @@ export function HeroScene({ className = '', interactive = true }: HeroSceneProps
         gl={{ alpha: true, antialias: true, powerPreference: 'high-performance' }}
         dpr={[1, 1.5]}
       >
-        {/* Studio 3-Point Lighting Setup with High Visibility */}
-        <ambientLight intensity={1.2} />
+        {/* Soft fill and key lights tuned for white-grey studio backdrop */}
+        <ambientLight intensity={1.3} />
         {/* Crisp Key Light */}
         <directionalLight position={[6, 9, 6]} intensity={3.6} color="#ffffff" />
         {/* Soft Fill Light (cool studio cyan) */}
@@ -347,12 +347,6 @@ export function HeroScene({ className = '', interactive = true }: HeroSceneProps
         <pointLight position={[0, 2.2, -3.2]} intensity={5.2} color="#D5FF40" distance={12} />
         {/* Front Soft Fill Light */}
         <pointLight position={[0, -0.5, 4.5]} intensity={2.2} color="#f5f3ef" distance={9} />
-
-        {/* Lighter Studio Cyclorama Backdrop Disc to outline camera silhouette */}
-        <mesh position={[0, 0, -3.0]}>
-          <planeGeometry args={[12, 12]} />
-          <meshBasicMaterial color="#27272a" />
-        </mesh>
 
         <Float speed={1.5} rotationIntensity={0.2} floatIntensity={0.35}>
           <CinemaCameraModel autoAnimate={true} />

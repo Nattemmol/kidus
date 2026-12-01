@@ -89,7 +89,7 @@ export function CategoryPage() {
 
   return (
     <main className="min-h-screen bg-[#080808] text-[#F5F3EF] pt-32 pb-24 px-6 sm:px-10 lg:px-16">
-      <div className="max-w-7xl mx-auto">
+      <div className={activeCategory === 'video' ? 'max-w-[1536px] mx-auto' : 'max-w-7xl mx-auto'}>
         <div className="mb-10">
           <Link
             to="/#disciplines"
@@ -129,13 +129,13 @@ export function CategoryPage() {
 
         {/* Clean Un-Overlapped Media Grid */}
         {activeCategory === 'video' ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-12">
             {items.map((item) => (
               <div
                 key={item.id}
                 className="w-full rounded-2xl bg-[#111111] border border-white/10 p-3 sm:p-4 shadow-xl"
               >
-                <div className="w-full aspect-video rounded-xl bg-black overflow-hidden flex items-center justify-center">
+                <div className="w-full aspect-video min-h-[260px] sm:min-h-[340px] rounded-xl bg-black overflow-hidden flex items-center justify-center">
                   <video
                     src={item.src}
                     controls

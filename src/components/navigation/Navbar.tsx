@@ -63,7 +63,7 @@ export const Navbar: React.FC<NavbarProps> = ({ className = '' }) => {
       if (href === '/' || href === '/#home') {
         e.preventDefault();
         window.scrollTo({ top: 0, behavior: 'smooth' });
-        window.history.pushState(null, '', '/');
+        window.history.pushState(null, '', import.meta.env.BASE_URL);
         return;
       }
 
@@ -132,8 +132,8 @@ export const Navbar: React.FC<NavbarProps> = ({ className = '' }) => {
                   </span>
                 </Link>
               ) : (
-                <a
-                  href="/"
+                <Link
+                  to="/"
                   onClick={(e) => handleNavClick(e, '/')}
                   className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D5FF40] rounded-xl p-1"
                   aria-label="KIDUS Portfolio Home"
@@ -154,7 +154,7 @@ export const Navbar: React.FC<NavbarProps> = ({ className = '' }) => {
                   <span className="font-heading font-bold text-lg sm:text-xl tracking-[0.22em] text-[#F5F3EF] group-hover:text-white transition-colors">
                     {creator.name}
                   </span>
-                </a>
+                </Link>
               )}
             </div>
 
@@ -235,28 +235,28 @@ export const Navbar: React.FC<NavbarProps> = ({ className = '' }) => {
                   <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </Link>
               ) : (
-                <a
-                  href="/#contact"
+                <Link
+                  to="/#contact"
                   onClick={handleContactClick}
                   className="group relative inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#D5FF40] text-[#080808] font-heading font-bold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 hover:bg-white hover:shadow-[0_0_25px_rgba(213,255,64,0.5)] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D5FF40]"
                 >
                   <span>LET'S WORK TOGETHER</span>
                   <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                </a>
+                </Link>
               )}
             </div>
 
             {/* ─── MOBILE CONTROLS ─── */}
             <div className="flex md:hidden items-center gap-3">
               {/* Compact CTA for Mobile */}
-              <a
-                href="/#contact"
+              <Link
+                to="/#contact"
                 onClick={handleContactClick}
                 className="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#D5FF40] text-[#080808] font-heading font-bold text-[10px] uppercase tracking-wider hover:bg-white transition-colors"
               >
                 <span>CONNECT</span>
                 <ArrowUpRight className="w-3 h-3" />
-              </a>
+              </Link>
 
               {/* Hamburger Button */}
               <HamburgerButton

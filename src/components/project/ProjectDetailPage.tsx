@@ -66,7 +66,7 @@ export function ProjectDetailPage() {
         onNavigate={setActiveImageIndex}
       />
 
-      <article className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 pt-32 sm:pt-40 pb-28">
+      <article className="max-w-[1536px] mx-auto px-6 sm:px-10 lg:px-16 pt-32 sm:pt-40 pb-28">
         <div className="space-y-16 sm:space-y-24">
           {/* Top Bar: Back + Category Label */}
           <div className="flex flex-wrap items-center justify-between gap-6 pb-6 border-b border-white/10">
@@ -99,7 +99,7 @@ export function ProjectDetailPage() {
                 controls
                 playsInline
                 preload="metadata"
-                className="w-full max-h-[720px] rounded-2xl bg-black object-contain"
+                className="w-full min-h-[340px] sm:min-h-[480px] max-h-[864px] rounded-2xl bg-black object-contain"
               />
             </div>
           ) : (

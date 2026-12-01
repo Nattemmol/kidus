@@ -193,7 +193,7 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({
       if (href === '/' || href === '/#home') {
         e.preventDefault();
         window.scrollTo({ top: 0, behavior: 'smooth' });
-        window.history.pushState(null, '', '/');
+        window.history.pushState(null, '', import.meta.env.BASE_URL);
         onClose();
         return;
       }
@@ -412,14 +412,14 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({
                   <ArrowUpRight className="w-4 h-4" />
                 </Link>
               ) : (
-                <a
-                  href="/#contact"
+                <Link
+                  to="/#contact"
                   onClick={handleContactClick}
                   className="w-full max-w-sm py-4 px-6 rounded-full bg-[#D5FF40] text-[#080808] font-heading font-bold text-xs uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-white transition-all shadow-[0_0_25px_rgba(213,255,64,0.3)] cursor-pointer"
                 >
                   <span>LET'S WORK TOGETHER</span>
                   <ArrowUpRight className="w-4 h-4" />
-                </a>
+                </Link>
               )}
             </motion.div>
           </div>

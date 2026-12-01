@@ -68,15 +68,15 @@ export const AboutSection: React.FC = () => {
         </motion.div>
 
         {/* Main Content Grid: Generous split layout on desktop, stacked on mobile */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-20 lg:gap-32 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-20 items-start">
           
-          {/* Left Column: Introductory Video & Creator Portrait (Desktop 5 cols) */}
+          {/* Left Column: Introductory Video & Creator Portrait (Desktop 6 cols for +20% video width) */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: '-100px' }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-5 relative w-full space-y-8"
+            className="lg:col-span-6 relative w-full space-y-8"
           >
             {/* Introductory Video Card */}
             {creator.introVideo && (
@@ -92,7 +92,7 @@ export const AboutSection: React.FC = () => {
                   </span>
                 </div>
 
-                {/* Unobstructed Video Player */}
+                {/* Unobstructed Video Player (+20% dimensions) */}
                 <div className="p-3 sm:p-4 bg-black">
                   <video
                     src={creator.introVideo}
@@ -100,7 +100,7 @@ export const AboutSection: React.FC = () => {
                     controls
                     playsInline
                     preload="metadata"
-                    className="w-full max-h-[380px] rounded-2xl bg-black object-contain"
+                    className="w-full min-h-[280px] sm:min-h-[340px] max-h-[460px] rounded-2xl bg-black object-contain"
                   />
                 </div>
               </div>
@@ -156,8 +156,8 @@ export const AboutSection: React.FC = () => {
             </div>
           </motion.div>
 
-          {/* Right Column: Editorial Text, Statement & Details (Desktop 7 cols) */}
-          <div className="lg:col-span-7 flex flex-col space-y-16 sm:space-y-20">
+          {/* Right Column: Editorial Text, Statement & Details (Desktop 6 cols) */}
+          <div className="lg:col-span-6 flex flex-col space-y-16 sm:space-y-20">
             
             {/* Headline */}
             <motion.div

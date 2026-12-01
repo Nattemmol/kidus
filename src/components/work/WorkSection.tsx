@@ -151,13 +151,13 @@ export function WorkSection() {
                 Video
               </h3>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-12">
                 {videos.map((item) => (
                   <div
                     key={item.id}
                     className="w-full rounded-2xl bg-[#111111] border border-white/10 p-3 sm:p-4 shadow-xl"
                   >
-                    <div className="w-full aspect-video rounded-xl bg-black overflow-hidden flex items-center justify-center">
+                    <div className="w-full aspect-video min-h-[260px] sm:min-h-[340px] rounded-xl bg-black overflow-hidden flex items-center justify-center">
                       <video
                         src={item.src}
                         controls
