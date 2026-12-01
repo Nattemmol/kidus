@@ -45,7 +45,7 @@ export function ProjectDetailPage() {
             Project Not Found
           </h1>
           <Link
-            to="/#work"
+            to="/#disciplines"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#191919] border border-[#D5FF40]/30 text-[#F5F3EF] hover:border-[#D5FF40] hover:text-[#D5FF40] transition-all duration-300 font-semibold text-sm tracking-wider uppercase"
           >
             <ArrowLeft className="w-4 h-4" />
@@ -71,7 +71,7 @@ export function ProjectDetailPage() {
           {/* Top Bar: Back + Category Label */}
           <div className="flex flex-wrap items-center justify-between gap-6 pb-6 border-b border-white/10">
             <Link
-              to="/#work"
+              to="/#disciplines"
               className="group inline-flex items-center gap-2.5 text-xs font-mono font-bold uppercase tracking-[0.2em] text-[#A4A4A4] hover:text-[#D5FF40] transition-colors"
             >
               <ArrowLeft className="w-4 h-4 transition-transform duration-200 group-hover:-translate-x-1" />

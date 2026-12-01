@@ -119,8 +119,8 @@ export const Hero: React.FC<HeroProps> = ({
           >
             {/* Primary CTA */}
             <a
-              href="#work"
-              onClick={handleScrollTo('work')}
+              href="#disciplines"
+              onClick={handleScrollTo('disciplines')}
               className="group relative inline-flex items-center justify-center gap-3.5 px-10 sm:px-12 py-5 sm:py-6 rounded-2xl bg-[#D5FF40] text-[#080808] font-bold text-sm sm:text-base tracking-[0.16em] uppercase transition-all duration-300 hover:bg-[#e4ff6e] hover:shadow-[0_0_50px_rgba(213,255,64,0.6)] hover:-translate-y-1 active:translate-y-0 cursor-pointer shadow-2xl"
             >
               <span>EXPLORE SELECTED WORK</span>

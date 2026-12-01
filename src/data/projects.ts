@@ -25,7 +25,8 @@ export const creator: CreatorInfo = {
 // ─── NAVIGATION ───────────────────────────────────────────
 export const navItems: NavItem[] = [
   { label: 'Home', href: '/' },
-  { label: 'Work', href: '/#work' },
+  { label: 'Work', href: '/#disciplines' },
+  { label: 'Pricing', href: '/#pricing' },
   { label: 'About', href: '/#about' },
   { label: 'Contact', href: '/#contact' },
 ];

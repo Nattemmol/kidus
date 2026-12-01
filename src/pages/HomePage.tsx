@@ -2,7 +2,7 @@ import { Hero } from '../components/hero/Hero';
 import { CinematicTicker } from '../components/common/CinematicTicker';
 import { CreativeIntro } from '../components/about/CreativeIntro';
 import { DisciplineCards } from '../components/disciplines/DisciplineCards';
-import { WorkSection } from '../components/work/WorkSection';
+import { PricingSection } from '../components/pricing/PricingSection';
 import { AboutSection } from '../components/about/AboutSection';
 import { ContactSection } from '../components/contact/ContactSection';
 
@@ -21,8 +21,8 @@ export function HomePage() {
       {/* Act III: The Three Specialized Disciplines */}
       <DisciplineCards />
 
-      {/* Act IV: The Portfolio Archives & Screening Room */}
-      <WorkSection />
+      {/* Act IV: Wedding Packages & Pricing */}
+      <PricingSection />
 
       {/* Act V: The Creative Mind & Methodology */}
       <AboutSection />

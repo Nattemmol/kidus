@@ -81,7 +81,8 @@ export const Footer: React.FC = () => {
   // Default navigation fallback if not provided
   const navigationLinks = navItems && navItems.length > 0 ? navItems : [
     { label: 'Home', href: '/' },
-    { label: 'Work', href: '/#work' },
+    { label: 'Work', href: '/#disciplines' },
+    { label: 'Pricing', href: '/#pricing' },
     { label: 'About', href: '/#about' },
     { label: 'Contact', href: '/#contact' },
   ];

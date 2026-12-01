@@ -210,11 +210,11 @@ export function StudioUploadPage() {
       <div className="max-w-4xl mx-auto">
         <div className="mb-10 flex items-center justify-between gap-4">
           <Link
-            to="/#work"
+            to="/#disciplines"
             className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] text-[#A4A4A4] hover:text-[#D5FF40] transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
-            <span>Back to Portfolio</span>
+            <span>Back to Home</span>
           </Link>
 
           {authEmail && (
@@ -304,10 +304,16 @@ export function StudioUploadPage() {
                   </h1>
                 </div>
                 <Link
-                  to="/#work"
+                  to={
+                    selectedCategory === 'video'
+                      ? '/work/video'
+                      : selectedCategory === 'graphic-design'
+                      ? '/work/graphic-design'
+                      : '/work/photo'
+                  }
                   className="px-5 py-2.5 rounded-full bg-white/5 border border-white/15 text-xs font-mono uppercase tracking-wider text-[#F5F3EF] hover:border-[#D5FF40] hover:text-[#D5FF40] transition-colors self-start sm:self-auto"
                 >
-                  View Portfolio
+                  View {currentCategoryConfig.label} Page
                 </Link>
               </div>
 

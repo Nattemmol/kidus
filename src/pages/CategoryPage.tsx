@@ -92,7 +92,7 @@ export function CategoryPage() {
       <div className="max-w-7xl mx-auto">
         <div className="mb-10">
           <Link
-            to="/#work"
+            to="/#disciplines"
             className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] text-[#A4A4A4] hover:text-[#D5FF40] transition-colors"
           >
             <ArrowLeft className="w-3.5 h-3.5" />

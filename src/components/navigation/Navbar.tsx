@@ -24,7 +24,7 @@ function useSafePathname(): string {
  */
 export const Navbar: React.FC<NavbarProps> = ({ className = '' }) => {
   const isScrolled = useScrollPosition(50);
-  const activeSection = useActiveSection(['home', 'work', 'about', 'contact', 'hero']);
+  const activeSection = useActiveSection(['home', 'disciplines', 'pricing', 'about', 'contact', 'hero']);
   const inRouter = useInRouterContext();
   const currentPathname = useSafePathname();
 
